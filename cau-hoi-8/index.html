@@ -3,12 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Câu hỏi 8 | Nguyễn Hoà Ngọc Nhiên</title>
+  <meta name="author" content="Nguyễn Hoà Ngọc Nhiên - 231A010265">
+  <title>Câu hỏi 8 - Lý thuyết JavaScript | Nguyễn Hoà Ngọc Nhiên</title>
   <link rel="stylesheet" href="../menu.css">
   <style>
-    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f1f5f9; color: #1e293b; }
-    main { max-width: 760px; margin: 30px auto; background: #fff; padding: 28px; border-radius: 14px; line-height: 1.7; }
-    h1 { color: #2563eb; margin-top: 0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f1f5f9; color: #1e293b; line-height: 1.65; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 24px 16px 40px; }
+    .head { background: #1e3a8a; color: #fff; border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; }
+    .head h1 { margin: 0 0 6px; font-size: 1.6rem; }
+    .head p { margin: 0; opacity: 0.9; }
+    .toc { background: #fff; border-radius: 12px; padding: 14px 20px; margin-bottom: 18px; }
+    .toc b { color: #1e3a8a; }
+    .toc a { display: block; color: #2563eb; text-decoration: none; padding: 3px 0; }
+    .toc a:hover { text-decoration: underline; }
+    .q { background: #fff; border-radius: 12px; padding: 6px 24px 16px; margin-bottom: 16px; border-left: 6px solid #2563eb; scroll-margin-top: 70px; }
+    .q h2 { color: #1e3a8a; font-size: 1.2rem; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 0.9rem; line-height: 1.5; }
+    code { font-family: Consolas, "Courier New", monospace; }
+    .table-wrap { overflow-x: auto; margin: 12px 0; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #1e3a8a; color: #fff; }
+    tbody tr:nth-child(even) { background: #dbeafe55; }
+    td:first-child { font-weight: bold; }
+    li { margin-bottom: 4px; }
   </style>
 </head>
 <body>
@@ -21,10 +40,114 @@
     <a href="../bai35b/index.html">Bài 35b</a>
     <a href="../cau-hoi-8/index.html" class="active" aria-current="page">Câu hỏi 8</a>
   </nav>
-  <main>
-    <h1>Câu hỏi 8</h1>
-    <p><b>Nguyễn Hoà Ngọc Nhiên</b> – MSSV: 231A010265</p>
-    <p>(Nội dung câu hỏi 8 sẽ được cập nhật.)</p>
+  <main class="wrap">
+    <header class="head">
+      <h1>CÂU HỎI 08 – LÝ THUYẾT JAVASCRIPT</h1>
+      <p>Nguyễn Hoà Ngọc Nhiên – MSSV: 231A010265</p>
+    </header>
+
+    <nav class="toc">
+      <b>Mục lục</b>
+      <a href="#q1">Câu 1. JavaScript là gì? Nó được dùng để làm gì trong thiết kế web?</a>
+      <a href="#q2">Câu 2. Các kiểu dữ liệu chính trong JavaScript</a>
+      <a href="#q3">Câu 3. Sự khác biệt giữa var, let và const</a>
+      <a href="#q4">Câu 4. JavaScript có phải là ngôn ngữ đơn luồng không?</a>
+      <a href="#q5">Câu 5. Toán tử delete trong JavaScript có tác dụng gì?</a>
+    </nav>
+
+    <section class="q" id="q1">
+      <h2>Câu 1. JavaScript là gì? Nó được dùng để làm gì trong thiết kế web?</h2>
+      <p><strong>JavaScript (JS)</strong> là ngôn ngữ lập trình kịch bản, thông dịch, chạy trực tiếp trên trình duyệt (và trên máy chủ qua Node.js). Cùng với HTML (cấu trúc) và CSS (trình bày), JavaScript là thành phần thứ ba tạo nên trang web, phụ trách phần <strong>hành vi và tương tác</strong>.</p>
+      <p>Công dụng trong thiết kế web:</p>
+      <ul>
+        <li><strong>Thao tác DOM:</strong> thêm, sửa, xoá, ẩn/hiện nội dung HTML và CSS sau khi trang đã tải.</li>
+        <li><strong>Xử lý sự kiện:</strong> phản hồi click, gõ phím, cuộn trang, rê chuột…</li>
+        <li><strong>Kiểm tra dữ liệu form</strong> ngay trên trình duyệt trước khi gửi đi (email, mật khẩu…).</li>
+        <li><strong>Hiệu ứng, animation, game:</strong> slideshow, menu thả xuống, đồng hồ đếm ngược, game trên web.</li>
+        <li><strong>Giao tiếp với server không tải lại trang</strong> (fetch/AJAX), lấy dữ liệu từ API.</li>
+        <li><strong>Lưu dữ liệu phía trình duyệt</strong> bằng LocalStorage, SessionStorage, Cookie.</li>
+      </ul>
+    </section>
+    <section class="q" id="q2">
+      <h2>Câu 2. Các kiểu dữ liệu chính trong JavaScript</h2>
+      <p>JavaScript có <strong>8 kiểu dữ liệu</strong>, chia thành 2 nhóm:</p>
+      <p><strong>a) 7 kiểu nguyên thuỷ (primitive)</strong> – lưu giá trị trực tiếp, không thay đổi được:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Kiểu</th><th>Ý nghĩa</th><th>Ví dụ</th></tr></thead>
+        <tbody>
+          <tr><td>Number</td><td>Số nguyên và số thực</td><td>10, 3.14, NaN, Infinity</td></tr>
+          <tr><td>String</td><td>Chuỗi ký tự</td><td>"Xin chào", 'abc', `${ten}`</td></tr>
+          <tr><td>Boolean</td><td>Đúng / sai</td><td>true, false</td></tr>
+          <tr><td>Undefined</td><td>Biến đã khai báo nhưng chưa gán giá trị</td><td>let x; // undefined</td></tr>
+          <tr><td>Null</td><td>Giá trị rỗng, gán có chủ đích</td><td>let y = null;</td></tr>
+          <tr><td>BigInt</td><td>Số nguyên rất lớn</td><td>12345678901234567890n</td></tr>
+          <tr><td>Symbol</td><td>Giá trị định danh duy nhất</td><td>Symbol("id")</td></tr>
+        </tbody>
+      </table></div>
+      <p><strong>b) Kiểu tham chiếu Object</strong> – lưu tập hợp dữ liệu và chức năng. Mảng (Array), hàm (Function), ngày tháng (Date) đều là dạng đặc biệt của Object.</p>
+      <pre><code>let sv  = { ten: "Nhiên", mssv: "231A010265" }; // Object
+let mang = [1, 2, 3];                             // Array
+function chao() { return "Hi"; }                // Function
+
+typeof 10;      // "number"
+typeof null;    // "object" (lỗi lịch sử của JS)
+Array.isArray(mang); // true</code></pre>
+    </section>
+    <section class="q" id="q3">
+      <h2>Câu 3. Sự khác biệt giữa var, let và const</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Tiêu chí</th><th>var</th><th>let</th><th>const</th></tr></thead>
+        <tbody>
+          <tr><td>Phạm vi (scope)</td><td>Hàm (function scope)</td><td>Khối { } (block scope)</td><td>Khối { } (block scope)</td></tr>
+          <tr><td>Khai báo lại cùng tên</td><td>Được</td><td>Không</td><td>Không</td></tr>
+          <tr><td>Gán lại giá trị</td><td>Được</td><td>Được</td><td>Không</td></tr>
+          <tr><td>Bắt buộc gán khi khai báo</td><td>Không</td><td>Không</td><td>Có</td></tr>
+          <tr><td>Hoisting</td><td>Được đưa lên đầu, giá trị undefined</td><td>Được đưa lên nhưng nằm trong "vùng chết tạm thời" (TDZ), dùng trước khai báo sẽ lỗi</td><td>Giống let</td></tr>
+          <tr><td>Ra đời</td><td>Từ đầu</td><td>ES6 (2015)</td><td>ES6 (2015)</td></tr>
+        </tbody>
+      </table></div>
+      <pre><code>if (true) {
+  var a = 1;
+  let b = 2;
+}
+console.log(a); // 1  -&gt; var lọt ra ngoài khối
+console.log(b); // Lỗi: b is not defined
+
+const PI = 3.14;
+PI = 3;          // Lỗi: không gán lại được
+const sv = { ten: "A" };
+sv.ten = "B";    // Được: chỉ cấm gán lại biến, nội dung object vẫn sửa được</code></pre>
+      <p>Khuyến nghị: dùng <strong>const</strong> làm mặc định, <strong>let</strong> khi cần thay đổi giá trị, hạn chế dùng <strong>var</strong>.</p>
+    </section>
+    <section class="q" id="q4">
+      <h2>Câu 4. JavaScript có phải là ngôn ngữ đơn luồng không?</h2>
+      <p><strong>Có.</strong> JavaScript là ngôn ngữ <strong>đơn luồng (single-threaded)</strong>: chỉ có một <strong>call stack</strong>, tại một thời điểm chỉ thực thi một lệnh.</p>
+      <p>Tuy vậy JS vẫn xử lý được các tác vụ chờ (hẹn giờ, gọi mạng) mà không "đứng" trang nhờ cơ chế <strong>bất đồng bộ</strong> và <strong>Event Loop</strong>:</p>
+      <ul>
+        <li>Các tác vụ như setTimeout, fetch, sự kiện click được giao cho trình duyệt (Web APIs) xử lý.</li>
+        <li>Khi xong, hàm callback được đưa vào hàng đợi (callback queue).</li>
+        <li>Event Loop liên tục kiểm tra: khi call stack trống thì lấy callback trong hàng đợi ra chạy.</li>
+      </ul>
+      <p>Vì đơn luồng nên một đoạn code tính toán quá lâu sẽ làm trang bị treo. Khi cần chạy song song thật sự có thể dùng <strong>Web Workers</strong>.</p>
+    </section>
+    <section class="q" id="q5">
+      <h2>Câu 5. Toán tử delete trong JavaScript có tác dụng gì?</h2>
+      <p>delete là <strong>toán tử</strong> (không phải hàm) dùng để <strong>xoá một thuộc tính khỏi object</strong>. Kết quả trả về true nếu xoá được (hoặc thuộc tính không tồn tại).</p>
+      <pre><code>let sv = { ten: "Nhiên", tuoi: 21 };
+delete sv.tuoi;          // true
+console.log(sv);         // { ten: "Nhiên" }
+console.log(sv.tuoi);    // undefined</code></pre>
+      <p>Những điểm cần lưu ý:</p>
+      <ul>
+        <li><strong>Không xoá được biến</strong> khai báo bằng var, let, const, cũng không xoá được hàm (ở strict mode còn báo lỗi).</li>
+        <li><strong>Dùng với mảng:</strong> delete arr[1] chỉ để lại "lỗ trống" (empty), độ dài mảng không đổi. Muốn xoá phần tử mảng nên dùng splice() hoặc filter().</li>
+        <li>Không xoá được thuộc tính không cho phép cấu hình (ví dụ Math.PI).</li>
+        <li>delete không trực tiếp giải phóng bộ nhớ; bộ nhớ chỉ được thu hồi khi không còn tham chiếu nào tới giá trị (garbage collection).</li>
+      </ul>
+      <pre><code>let arr = ["a", "b", "c"];
+delete arr[1];     // ["a", empty, "c"], arr.length vẫn là 3
+arr.splice(1, 1);  // cách đúng: ["a", "c"]</code></pre>
+    </section>
   </main>
 </body>
 </html>
