@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nguyễn Hoà Ngọc Nhiên - 231A010265">
+  <title>Bài 34 - Danh sách sản phẩm | Ngọc Nhiên</title>
+  <link rel="stylesheet" href="../menu.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu-bar" aria-label="Menu bài tập">
+    <a href="../index.html">🏠 Trang chủ</a>
+    <a href="../bai36/index.html">Bài 36</a>
+    <a href="../bai34/index.html" class="active" aria-current="page">Bài 34</a>
+    <a href="../bai35/index.html">Bài 35</a>
+    <a href="../bai35a/index.html">Bài 35a</a>
+    <a href="../bai35b/index.html">Bài 35b</a>
+    <a href="../cau-hoi-8/index.html">Câu hỏi 8</a>
+  </nav>
+  <header class="header">
+    <h1>Cửa hàng Công nghệ</h1>
+    <p class="student">Bài tập 34 – Nguyễn Hoà Ngọc Nhiên – MSSV: 231A010265</p>
+  </header>
+
+  <main class="container">
+    <div class="search-box">
+      <label for="searchInput">Tìm sản phẩm theo tên:</label>
+      <input type="text" id="searchInput" placeholder="Ví dụ: tai nghe, LAPTOP, chuột..." maxlength="50" autocomplete="off">
+      <p id="resultInfo" class="result-info"></p>
+    </div>
+
+    <p id="message" class="message hidden"></p>
+
+    <section id="productList" class="product-grid"></section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Nguyễn Hoà Ngọc Nhiên – Lập trình Web cơ bản (INT326)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

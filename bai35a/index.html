@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nguyễn Hoà Ngọc Nhiên - 231A010265">
+  <title>Bài 35a - Game lật thẻ | Ngọc Nhiên</title>
+  <link rel="stylesheet" href="../menu.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu-bar" aria-label="Menu bài tập">
+    <a href="../index.html">🏠 Trang chủ</a>
+    <a href="../bai36/index.html">Bài 36</a>
+    <a href="../bai34/index.html">Bài 34</a>
+    <a href="../bai35/index.html">Bài 35</a>
+    <a href="../bai35a/index.html" class="active" aria-current="page">Bài 35a</a>
+    <a href="../bai35b/index.html">Bài 35b</a>
+    <a href="../cau-hoi-8/index.html">Câu hỏi 8</a>
+  </nav>
+  <header class="header">
+    <h1>🍓 Lật Thẻ Trái Cây 🍉</h1>
+    <p class="student">Bài tập 35a – Nguyễn Hoà Ngọc Nhiên – MSSV: 231A010265</p>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="stat">Số lượt lật: <strong id="moves">0</strong></div>
+      <div class="stat">Cặp đã tìm: <strong id="pairs">0</strong>/8</div>
+      <button id="btnRestart" class="btn">↻ Chơi lại</button>
+    </div>
+
+    <section id="board" class="board" aria-label="Bàn chơi"></section>
+  </main>
+
+  <!-- Bảng chúc mừng -->
+  <div id="winModal" class="modal-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+      <div class="trophy">🏆</div>
+      <h2 id="winTitle">Chúc mừng bạn đã thắng!</h2>
+      <p>Bạn đã tìm đủ 8 cặp thẻ với <strong id="finalMoves">0</strong> lượt lật.</p>
+      <button id="btnPlayAgain" class="btn">Chơi ván mới</button>
+    </div>
+  </div>
+
+  <footer class="footer">© 2026 Nguyễn Hoà Ngọc Nhiên – Lập trình Web cơ bản (INT326)</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

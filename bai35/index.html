@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nguyễn Hoà Ngọc Nhiên - 231A010265">
+  <title>Bài 35 - Form đăng ký | Ngọc Nhiên</title>
+  <link rel="stylesheet" href="../menu.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu-bar" aria-label="Menu bài tập">
+    <a href="../index.html">🏠 Trang chủ</a>
+    <a href="../bai36/index.html">Bài 36</a>
+    <a href="../bai34/index.html">Bài 34</a>
+    <a href="../bai35/index.html" class="active" aria-current="page">Bài 35</a>
+    <a href="../bai35a/index.html">Bài 35a</a>
+    <a href="../bai35b/index.html">Bài 35b</a>
+    <a href="../cau-hoi-8/index.html">Câu hỏi 8</a>
+  </nav>
+  <main class="page">
+    <form id="registerForm" class="form" novalidate>
+      <h1>Đăng ký tài khoản</h1>
+      <p class="student">Bài tập 35 – Nguyễn Hoà Ngọc Nhiên – MSSV: 231A010265</p>
+
+      <div class="field">
+        <label for="fullname">Họ và tên</label>
+        <input type="text" id="fullname" name="fullname" maxlength="50" placeholder="Nguyễn Văn A" autocomplete="name">
+        <small class="error" id="fullnameError"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" maxlength="100" placeholder="tenban@gmail.com" autocomplete="email">
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Mật khẩu</label>
+        <input type="password" id="password" name="password" maxlength="64" placeholder="Ít nhất 8 ký tự" autocomplete="new-password">
+        <small class="hint">Gồm ít nhất 8 ký tự, có chữ hoa, chữ thường và số.</small>
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <div class="field checkbox">
+        <input type="checkbox" id="agree" name="agree">
+        <label for="agree">Tôi đồng ý với <a href="#" onclick="return false;">điều khoản sử dụng</a></label>
+      </div>
+      <small class="error" id="agreeError"></small>
+
+      <button type="submit" id="submitBtn">Đăng ký</button>
+
+      <div id="successBox" class="success" hidden></div>
+    </form>
+  </main>
+
+  <footer class="footer">© 2026 Nguyễn Hoà Ngọc Nhiên – Lập trình Web cơ bản (INT326)</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
